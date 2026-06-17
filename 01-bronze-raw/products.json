@@ -1,0 +1,17 @@
+[
+  {"id": 1, "nome": "Notebook Dell Inspiron", "categoria": "eletronicos", "preco": "3299.99", "estoque": "15", "sku": "NOTE-DELL-001", "data_cadastro": "2024-01-10", "ativo": "sim"},
+  {"id": 2, "nome": "Mouse Logitech MX Master", "categoria": "eletronicos", "preco": "450.00", "estoque": "42", "sku": "MOUS-LOG-002", "data_cadastro": "2024-01-12", "ativo": "sim"},
+  {"id": 3, "nome": "Cadeira Gamer ThunderX3", "categoria": "moveis", "preco": "1899.90", "estoque": "8", "sku": "CADE-THX-003", "data_cadastro": "2024-01-15", "ativo": "sim"},
+  {"id": 4, "nome": "Monitor LG 27''", "categoria": "eletronicos", "preco": "2100.00", "estoque": "0", "sku": "MONI-LG-004", "data_cadastro": "2024-01-18", "ativo": "nao"},
+  {"id": 5, "nome": "Teclado Mecânico Redragon", "categoria": "eletronicos", "preco": "320.50", "estoque": "30", "sku": "TECL-RED-005", "data_cadastro": "2024-01-20", "ativo": "sim"},
+  {"id": 6, "nome": "Headset HyperX Cloud", "categoria": "eletronicos", "preco": "599.00", "estoque": "22", "sku": "HEAD-HYP-006", "data_cadastro": "2024-01-22", "ativo": "sim"},
+  {"id": 7, "nome": "Mesa de Escritório", "categoria": "moveis", "preco": "750.00", "estoque": "5", "sku": "MESA-ESC-007", "data_cadastro": "2024-01-25", "ativo": "sim"},
+  {"id": 8, "nome": "Webcam Logitech C920", "categoria": "eletronicos", "preco": "580.00", "estoque": "18", "sku": "WEBC-LOG-008", "data_cadastro": "2024-01-28", "ativo": "sim"},
+  {"id": 9, "nome": "HD Externo Seagate 1TB", "categoria": "eletronicos", "preco": "299.90", "estoque": "35", "sku": "HDEX-SEA-009", "data_cadastro": "2024-02-01", "ativo": "sim"},
+  {"id": 10, "nome": "Suporte para Monitor", "categoria": "acessorios", "preco": "189.00", "estoque": "0", "sku": "SUPO-MON-010", "data_cadastro": "2024-02-05", "ativo": "nao"},
+  {"id": 11, "nome": "Impressora HP LaserJet", "categoria": "eletronicos", "preco": "1250.00", "estoque": "7", "sku": "IMPR-HP-011", "data_cadastro": "2024-02-08", "ativo": "sim"},
+  {"id": 12, "nome": "Roteador TP-Link AX3000", "categoria": "eletronicos", "preco": "480.00", "estoque": "12", "sku": "ROTE-TPL-012", "data_cadastro": "2024-02-10", "ativo": "sim"},
+  {"id": 13, "nome": "Estante Organizadora", "categoria": "moveis", "preco": "420.00", "estoque": "9", "sku": "ESTA-ORG-013", "data_cadastro": "2024-02-12", "ativo": "sim"},
+  {"id": 14, "nome": "Notebook Stand Ajustável", "categoria": "acessorios", "preco": "145.00", "estoque": "50", "sku": "SUPO-NOTE-014", "data_cadastro": "2024-02-15", "ativo": "sim"},
+  {"id": 15, "nome": "SSD Samsung 500GB", "categoria": "eletronicos", "preco": "380.00", "estoque": "28", "sku": "SSD-SAM-015", "data_cadastro": "2024-02-18", "ativo": "sim"}
+]
